@@ -400,12 +400,23 @@ h1 {
 .service-card {
   display: flex;
   flex-direction: column;
-  align-self: stretch;
   min-width: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 14px 14px 22px;
   background: #fff;
+  box-shadow: 0 6px 20px rgb(22 57 81 / 6%);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+.service-card:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 10px 24px rgb(22 57 81 / 12%);
+}
+@media (hover: hover) {
+  .service-card:hover {
+    border-color: #9db6c8;
+    box-shadow: 0 10px 24px rgb(22 57 81 / 12%);
+  }
 }
 .service-card-image {
   width: 100%;
@@ -1125,13 +1136,32 @@ h1 {
   background: var(--surface);
   border-color: #7793a5;
 }
-.service-page-link {
+.service-card .service-page-link {
   margin-top: 14px;
-  border-top: 1px solid var(--line);
-  padding-top: 12px;
+  display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
-  color: var(--blue);
+  min-height: 46px;
+  padding: 9px 14px;
+  border-radius: 9px;
+  background: #e8f2f8;
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.service-card .service-page-link:hover,
+.service-card .service-page-link:focus-visible {
+  background: var(--blue);
+  color: #fff;
+}
+.service-page-link > [aria-hidden] {
+  font-size: 1.15rem;
+}
+.service-card:has(details) summary {
+  color: var(--muted);
+  cursor: pointer;
 }
 .service-card > p + .service-page-link {
   margin-top: auto;
