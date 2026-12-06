@@ -95,9 +95,12 @@
     <a class="skip-link" href="#main">Preskočiť na obsah</a>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" href="#home" aria-label="Pejona – domov"
-          ><img src="assets/logos/pejona.svg" alt="" width="72" height="72"
-        /></a>
+        <a class="logo" href="#home"
+          ><img src="assets/logos/pejona.svg" alt="" width="72" height="72" /><span
+            class="logo-word"
+            >Pejona</span
+          ></a
+        >
         <button
           class="menu-toggle"
           type="button"
@@ -182,9 +185,8 @@
               <span class="status-dot" aria-hidden="true"></span> UPRATOVACIE
               SLUŽBY · ŽILINA A OKOLIE
             </p>
-            <h1>
-              Upratovanie v Žiline.<br /><em>Čistý priestor, pokojná myseľ.</em>
-            </h1>
+            <h1>Upratovanie v Žiline</h1>
+            <p class="hero-slogan"><em>Čistý priestor, pokojná myseľ.</em></p>
             <p class="hero-description">
               Profesionálne upratovanie pre domácnosti a firmy. O poriadok sa
               postaráme my, vy získate čas na to, na čom vám záleží.
@@ -227,58 +229,15 @@
               domácnosti aj firmy
             </div>
           </div>
-          <div
-            class="hero-visual"
-            role="region"
-            aria-roledescription="prezentácia"
-            aria-label="Upratovanie v rôznych priestoroch"
-          >
-            <div class="hero-slides">
-              <img
-                class="hero-slide is-active"
-                src="assets/hero-woman-office.webp"
-                alt="Žena čistí sklenenú priečku v modernej kancelárii"
-                width="1254"
-                height="1254"
-                fetchpriority="high"
-                aria-hidden="false"
-              />
-              <img
-                class="hero-slide"
-                src="assets/hero-team-office.webp"
-                alt="Muž a žena upratujú zasadaciu miestnosť"
-                width="1254"
-                height="1254"
-                loading="lazy"
-                aria-hidden="true"
-              />
-              <img
-                class="hero-slide"
-                src="assets/hero-team-industrial.webp"
-                alt="Žena a muž čistia podlahu a pracovný stôl v dielni"
-                width="1254"
-                height="1254"
-                loading="lazy"
-                aria-hidden="true"
-              />
-            </div>
-            <div class="photo-caption">
-              <span class="caption-symbol" aria-hidden="true"
-                ><svg
-                  class="icon"
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path
-                    d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"
-                  /></svg
-              ></span>
-              <div>
-                <strong>Čistota je v detailoch.</strong
-                ><span>Nechajte ich na nás.</span>
-              </div>
-            </div>
+          <div class="hero-visual">
+            <img
+              class="hero-photo"
+              src="assets/hero-woman-office.webp"
+              alt="Žena čistí sklenenú priečku v modernej kancelárii"
+              width="1254"
+              height="1254"
+              fetchpriority="high"
+            />
           </div>
         </div>
       </section>
@@ -305,6 +264,15 @@
           </div>
           <div class="service-grid">
             <article class="service-card">
+              <img
+                class="service-card-image"
+                src="assets/services/vypratavanie.webp"
+                alt=""
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="service-number">01</span>
               <h3>Vypratávanie a čistenie priestorov</h3>
               <p>
@@ -335,10 +303,21 @@
               <a
                 class="text-link service-page-link"
                 href="vypratavanie-priestorov.html"
-                >Podrobnosti o službe →</a
+                >Podrobnosti o službe<span class="visually-hidden">
+                  –Vypratávanie priestorov</span
+                ><span aria-hidden="true">→</span></a
               >
             </article>
             <article class="service-card">
+              <img
+                class="service-card-image"
+                src="assets/services/tepovanie.webp"
+                alt=""
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="service-number">02</span>
               <h3>Tepovanie kobercov vo firmách</h3>
               <p>
@@ -371,10 +350,21 @@
               <a
                 class="text-link service-page-link"
                 href="tepovanie-kobercov-vo-firmach.html"
-                >Podrobnosti o službe →</a
+                >Podrobnosti o službe<span class="visually-hidden">
+                  –Tepovanie kobercov vo firmách</span
+                ><span aria-hidden="true">→</span></a
               >
             </article>
             <article class="service-card">
+              <img
+                class="service-card-image"
+                src="assets/services/po-stavbe.webp"
+                alt=""
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="service-number">03</span>
               <h3>Upratovanie po stavbe</h3>
               <p>
@@ -407,10 +397,21 @@
               <a
                 class="text-link service-page-link"
                 href="upratovanie-po-stavbe-a-rekonstrukcii.html"
-                >Podrobnosti o službe →</a
+                >Podrobnosti o službe<span class="visually-hidden">
+                  –Upratovanie po stavbe a rekonštrukcii</span
+                ><span aria-hidden="true">→</span></a
               >
             </article>
             <article class="service-card">
+              <img
+                class="service-card-image"
+                src="assets/services/eventy.webp"
+                alt=""
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="service-number">04</span>
               <h3>Upratovanie po akciách a oslavách</h3>
               <p>
@@ -442,10 +443,21 @@
               <a
                 class="text-link service-page-link"
                 href="upratovanie-po-akciach-a-eventoch.html"
-                >Podrobnosti o službe →</a
+                >Podrobnosti o službe<span class="visually-hidden">
+                  –Upratovanie po akciách a eventoch</span
+                ><span aria-hidden="true">→</span></a
               >
             </article>
             <article class="service-card">
+              <img
+                class="service-card-image"
+                src="assets/services/trafostanice.webp"
+                alt=""
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="service-number">05</span>
               <h3>Čistenie trafostaníc VN</h3>
               <p>
@@ -478,10 +490,21 @@
               <a
                 class="text-link service-page-link"
                 href="cistenie-trafostanic-a-vn-rozvodni.html"
-                >Podrobnosti o službe →</a
+                >Podrobnosti o službe<span class="visually-hidden">
+                  –Čistenie trafostaníc a VN rozvodní</span
+                ><span aria-hidden="true">→</span></a
               >
             </article>
             <article class="service-card">
+              <img
+                class="service-card-image"
+                src="assets/services/pravidelne.webp"
+                alt=""
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="service-number">06</span>
               <h3>Pravidelné upratovanie</h3>
               <p>
@@ -491,7 +514,9 @@
               <a
                 class="text-link service-page-link"
                 href="pravidelne-upratovanie.html"
-                >Podrobnosti o službe →</a
+                >Podrobnosti o službe<span class="visually-hidden">
+                  –Pravidelné upratovanie</span
+                ><span aria-hidden="true">→</span></a
               >
             </article>
           </div>
