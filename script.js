@@ -1,5 +1,22 @@
 const toggle = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#navigation");
+const servicesMenu = navigation?.querySelector(".nav-services");
+
+if (servicesMenu) {
+  document.addEventListener("click", (event) => {
+    if (!servicesMenu.contains(event.target) || event.target.closest("a")) {
+      servicesMenu.open = false;
+    }
+  });
+
+  servicesMenu.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && servicesMenu.open) {
+      event.stopPropagation();
+      servicesMenu.open = false;
+      servicesMenu.querySelector("summary").focus();
+    }
+  });
+}
 
 if (toggle && navigation) {
   toggle.hidden = false;
